@@ -17,6 +17,20 @@ tqdm                         4.67.1
 All the scripts and their input files should be put in the same folder to work as expected.
 
 ## Data Augmentation
-The three scripts, including "Oversampling.py", "PsuedoData.py", and "PsuedoData+matebolic.py" are utilized to increase Ames-negative nitrosamines to balance data.
+The three scripts, including "Oversampling.py", "PsuedoData.py", and "PsuedoData+matebolic.py" are utilized to increase Ames-negative nitrosamines to balance data. The steps to implement the 5 strategies in the paper to synthesize data are introduced below.
 
-###
+### Oversampling
+
+### Metabolite addition
+
+### Metabolites + Oversampling
+
+### Analog addition
+
+### Metabolites + Analogs
+
+## Model construction
+"RF_Allkind.py", "RF_NitroOnly.py"
+
+## Explainability via LIME
+"Analyze_LIME.py"
