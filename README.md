@@ -4,5 +4,19 @@ This is the repository of datasets and codes of the jounal paper titled "Integra
 This project is licensed under the terms of the MIT license.
 
 ## Requirements
-The scripts were tested on Python 3. The following packages are required for this project.
+The scripts were run using Python 3 in miniconda environment. The following packages are required in this project.
 
+joblib                       1.5.1
+matplotlib-base              3.10.5
+numpy                        1.26.4
+pandas                       2.3.1
+rdkit                        2022.09.3
+scikit-learn                 1.7.1
+tqdm                         4.67.1
+
+All the scripts and their input files should be put in the same folder to work as expected.
+
+## Data Augmentation
+The three scripts, including "Oversampling.py", "PsuedoData.py", and "PsuedoData+matebolic.py" are utilized to increase Ames-negative nitrosamines to balance data.
+
+###
