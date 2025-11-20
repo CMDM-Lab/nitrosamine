@@ -17,7 +17,7 @@ tqdm                         4.67.1
 All the scripts and their input files should be put in the same folder to work as expected.
 The name of input file(s) in the Python script should be manually modified according to need.
 
-## Dataset
+## Description of Datasets
 "Data_N.csv" is the basis dataset of Ames test compounds including both nitrosamine and non-nitrosamines.
 "NitroNeg.csv" is composed of the Ames-negative nitrosamines in the "Data_N.csv".
 "PsuedoData.csv" is the structural analogs dataset.
