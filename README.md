@@ -50,7 +50,7 @@ Use "Data_N_Metabolites.csv" as the input file of "Oversampling.py"
 #### Metabolites + Analogs
 "PsuedoData+matebolic.py" takes "Data_N_Metabolites.csv" and "PsuedoData.csv" as inputs. The dataset should be manually reorganized by 
 1. removing Column H ("Metabolites") and the last column ("Outer") from "Data_N_Metabolites.csv", and
-2. fill in "Metabolites" to the column "Source" for the metabolites.
+2. filling in "Metabolites" to the column "Source" for the metabolites.
 
 ### Model construction
 "RF_Allkind.py" and "RF_NitroOnly.py" are the codes to build the RF model.
