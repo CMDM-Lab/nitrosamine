@@ -1,0 +1,15 @@
+# Environment for the analyses under revision_analyses/.
+# These were run on a newer stack than the model-construction environment;
+# the serialized models train under the older scikit-learn but load and predict here.
+name: nitrosamine-revision
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - scikit-learn=1.9.0
+  - pandas=3.0.5
+  - numpy
+  - scipy
+  - matplotlib
+  - joblib
+  - rdkit

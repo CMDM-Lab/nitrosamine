@@ -1,0 +1,14 @@
+# Environment for model construction and the original analysis scripts in codes/,
+# as reported in the paper's Materials and Methods.
+name: nitrosamine
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - scikit-learn=1.4.2
+  - numpy=1.26.4
+  - pandas=2.3.1
+  - rdkit=2022.09.3
+  - joblib=1.5.1
+  - matplotlib-base=3.10.5
+  - tqdm=4.67.1
