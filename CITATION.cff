@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use these datasets or code, please cite the archived release."
+type: software
+title: "From structural alert to development decision: an explainable in silico framework for N-nitrosamine impurity risk assessment and synthetic route selection — datasets and code"
+abstract: >-
+  Datasets and code for an explainable in silico framework that prioritizes
+  N-nitroso impurities during synthetic route selection, combining a standard
+  bacterial reverse mutation (Ames) classifier with retrosynthetic precursor
+  analysis. The models are a prioritization aid, not a regulatory determination.
+authors:
+  - family-names: Tien
+    given-names: Jie-Rui
+    affiliation: "Genome and Systems Biology Degree Program, Academia Sinica and National Taiwan University, Taipei, Taiwan"
+  - family-names: Wang
+    given-names: Pei-Hua
+    affiliation: "Graduate Institute of Biomedical Electronics and Bioinformatics, National Taiwan University, Taipei, Taiwan"
+  - family-names: Su
+    given-names: Bo-Han
+    affiliation: "Yoda Therapeutics Inc., Taipei, Taiwan"
+  - family-names: Tseng
+    given-names: Yufeng Jane
+    affiliation: "Department of Computer Science and Information Engineering, National Taiwan University, Taipei, Taiwan"
+    email: yjtseng@csie.ntu.edu.tw
+license: MIT
+repository-code: "https://github.com/CMDM-Lab/nitrosamine"
+version: "1.0"
+keywords:
+  - nitrosamine impurities
+  - NDSRI
+  - ICH M7
+  - mutagenicity prediction
+  - new approach methodologies
+  - QSAR
+  - explainable artificial intelligence
