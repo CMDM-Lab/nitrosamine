@@ -1,5 +1,5 @@
 # Nitrosamine datasets and codes
-This is the repository of the jounal paper titled "Integrating Explainable Artificial Intelligence and Carcinogenic Potency Characterization for Safer Nitrosamine Risk Assessment in Drug Synthesis."
+This is the repository of the jounal paper titled "From structural alert to development decision: an explainable in silico framework for *N*-nitrosamine impurity risk assessment and synthetic route selection"
 
 This project is licensed under the terms of the MIT license.
 
