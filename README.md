@@ -1,7 +1,11 @@
 # Nitrosamine datasets and codes
 This is the repository of the jounal paper titled "From structural alert to development decision: an explainable in silico framework for *N*-nitrosamine impurity risk assessment and synthetic route selection"
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22657446.svg)](https://doi.org/10.5281/zenodo.22657446)
+
 This project is licensed under the terms of the MIT license.
+
+Archived at Zenodo: https://doi.org/10.5281/zenodo.22657446 (concept DOI, always resolves to the latest version). Release v1.0 is the snapshot tagged at submission.
 
 ## Requirements
 The models reported in the paper were built under **scikit-learn 1.4.2** (pinned in `environment.yml`; see Materials and Methods). The list below is the miniconda environment in which the scripts in `codes/` were most recently run.

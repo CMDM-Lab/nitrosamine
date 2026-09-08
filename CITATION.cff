@@ -22,7 +22,15 @@ authors:
     affiliation: "Department of Computer Science and Information Engineering, National Taiwan University, Taipei, Taiwan"
     email: yjtseng@csie.ntu.edu.tw
 license: MIT
+doi: 10.5281/zenodo.22657446
 repository-code: "https://github.com/CMDM-Lab/nitrosamine"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.22657446
+    description: "Concept DOI — always resolves to the latest archived version"
+  - type: doi
+    value: 10.5281/zenodo.22657447
+    description: "Version DOI — the v1.0 archive"
 version: "1.0"
 keywords:
   - nitrosamine impurities
