@@ -49,7 +49,7 @@ The name of input file(s) in the Python script should be manually modified accor
 
 Both are rebuilt with "RF_NitroOnly.py" from augmented datasets produced by "PsuedoData.py" and "Oversampling.py" from "Data_N.csv" and "PsuedoData.csv".
 
-**The training scripts fix no random seed.** A refit therefore reproduces the figures reported in the paper to within the refit spread given in Supplementary Table S9, not exactly. The serialized models behind the published numbers are held by the authors and are available on request.
+**The training scripts fix no random seed.** A refit therefore reproduces the figures reported in the paper to within the refit spread given in Supplementary Table S9, not exactly.
 
 ## Robustness and external validation
 
