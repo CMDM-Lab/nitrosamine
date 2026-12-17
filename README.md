@@ -1,5 +1,7 @@
 # Nitrosamine datasets and codes
-This is the repository of the jounal paper titled "From structural alert to development decision: an explainable in silico framework for *N*-nitrosamine impurity risk assessment and synthetic route selection"
+This is the repository of the jounal paper titled "From structural alert to development decision: explainable in silico *N*-nitrosamine impurity risk assessment for synthetic route selection"
+
+Pei-Hua Wang and Jie-Rui Tien contributed equally to this work.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22657446.svg)](https://doi.org/10.5281/zenodo.22657446)
 
