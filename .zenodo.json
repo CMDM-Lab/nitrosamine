@@ -1,18 +1,18 @@
 {
   "upload_type": "software",
-  "title": "From structural alert to development decision: an explainable in silico framework for N-nitrosamine impurity risk assessment and synthetic route selection — datasets and code",
+  "title": "From structural alert to development decision: explainable in silico N-nitrosamine impurity risk assessment for synthetic route selection — datasets and code",
   "description": "<p>Datasets and code supporting an explainable in silico framework for prioritizing N-nitroso impurities during synthetic route selection.</p><p>Contents: the curated standard-Ames dataset of 7,696 compounds (239 N-nitroso, split into true nitrosamines, nitrosamide-like and aromatic N-nitroso classes), the CPCA structural-feature columns, the synthetic analog augmentation pipeline, random-forest training and evaluation scripts, LIME explainability analyses, the applicability-domain and sensitivity analyses, and the retrosynthesis-coupled \"Swiss cheese\" workflow.</p><p>The models predict the standard bacterial reverse mutation (Ames) outcome and are intended as a prioritization aid, not a regulatory determination. Nitrosamines are a cohort of concern under ICH M7 and are controlled on carcinogenic potency; predictions here do not substitute for an acceptable-intake determination, the carcinogenic potency categorization approach, or Enhanced Ames testing.</p>",
   "license": "MIT",
   "access_right": "open",
   "language": "eng",
   "creators": [
     {
-      "name": "Tien, Jie-Rui",
-      "affiliation": "Genome and Systems Biology Degree Program, Academia Sinica and National Taiwan University, Taipei, Taiwan"
-    },
-    {
       "name": "Wang, Pei-Hua",
       "affiliation": "Graduate Institute of Biomedical Electronics and Bioinformatics, National Taiwan University, Taipei, Taiwan"
+    },
+    {
+      "name": "Tien, Jie-Rui",
+      "affiliation": "Genome and Systems Biology Degree Program, Academia Sinica and National Taiwan University, Taipei, Taiwan"
     },
     {
       "name": "Su, Bo-Han",
@@ -37,5 +37,5 @@
     "synthetic route selection",
     "carcinogenic potency categorization approach"
   ],
-  "notes": "Funded by the Center for Advanced Computing and Imaging in Biomedicine (NTU-114L900703) through the Featured Areas Research Center Program within the Higher Education Sprout Project of the Ministry of Education, Taiwan; by the National Science and Technology Council (NSTC 114-2119-M-033-001 and NSTC 114-2221-E-002-167-MY3), Taiwan; and by the Chemicals Administration, Ministry of Environment (114DB002), Taiwan."
+  "notes": "Pei-Hua Wang and Jie-Rui Tien contributed equally to this work. Funded by the Center for Advanced Computing and Imaging in Biomedicine (NTU-114L900703) through the Featured Areas Research Center Program within the Higher Education Sprout Project of the Ministry of Education, Taiwan; by the National Science and Technology Council (NSTC 114-2119-M-033-001 and NSTC 114-2221-E-002-167-MY3), Taiwan; and by the Chemicals Administration, Ministry of Environment (114DB002), Taiwan."
 }
